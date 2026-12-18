@@ -1,0 +1,3 @@
+models/custom_cnn.keras
+__pycache__/
+.gradio/
